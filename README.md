@@ -1,4 +1,10 @@
-﻿# PDF_Cutter
+﻿# PDFcutter-legacy
+
+> [!WARNING]
+> PDFcutter-legacy의 개발과 유지보수는 종료되었습니다. 이 저장소는 기존 코드와 사용 기록을 보존하기 위해 남겨 둡니다.
+>
+> 후속 프로젝트는 **[PDFsplitter](https://github.com/INIS2/PDFsplitter)**입니다. 새로 사용하실 분은 PDFsplitter를 이용해 주세요.
+
 ## 요약
 GUI 기반 PDF 분할 도구입니다. 시작/종료 페이지 또는 페이지 수 기준으로 구간을 정의하고, 여러 PDF로 분할 저장합니다.
 PDF를 섹터별로 쪼개고 싶다 + 목차에 페이지가 있다 > 그 페이지 별로 PDF를 자동분할 가능
